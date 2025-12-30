@@ -1,0 +1,98 @@
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* ========== PROFILE SECTION ========== */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px; /* Sesuaikan dengan tinggi header */
+  z-index: 1000;
+}
+.profile {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 80px; /* Memberikan ruang agar konten tidak tertutup header */
+}
+
+.profile h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 2rem;
+}
+
+/* Style untuk profile-info */
+.profile-info {
+  margin-bottom: 30px;
+}
+
+.profile-item {
+  margin-bottom: 20px;
+}
+
+.profile-item label {
+  font-weight: bold;
+  color: #555;
+}
+
+.profile-item p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 5px;
+}
+
+/* Style untuk tombol edit */
+.edit-btn {
+  text-align: center;
+}
+
+.edit-btn .btn {
+  padding: 12px 25px;
+  background-color: #ffd369;
+  color: #111;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.edit-btn .btn:hover {
+  background-color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width: 768px) {
+  .profile {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .profile h2 {
+    font-size: 1.8rem;
+  }
+
+  .profile-item p {
+    font-size: 1rem;
+  }
+
+  .edit-btn .btn {
+    font-size: 14px;
+  }
+}

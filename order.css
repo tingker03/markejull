@@ -1,0 +1,127 @@
+/* ===== FIX HEADER BIAR TIDAK NUTUP ===== */
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 110px;
+  background: #F3F4F6; /* abu soft banget */
+  font-family: 'Inter', Arial, sans-serif;
+  color: #2e2e2e;
+}
+
+/* ===== BANNER ===== */
+.about-banner {
+  width: 100%;
+  background: #D9DDE5; /* tidak mencolok, warna sangat calm */
+  padding: 60px 20px;
+  text-align: center;
+  color: #333;
+}
+
+.about-banner .banner-content h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.title2 {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 15px;
+  color: #6e7485;
+}
+
+.title2 a {
+  color: #4a6cf7; /* biru soft */
+  text-decoration: none;
+}
+
+.title2 span {
+  color: #444;
+}
+
+/* ===== GRID PESANAN ===== */
+.orders {
+  padding: 40px 20px;
+}
+
+.box-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* ===== CARD PESANAN ===== */
+.box {
+  background: #E7E8E2;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04); /* shadow lebih soft */
+  border: 1px solid #ececec;
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+  transition: 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 26px rgba(0,0,0,0.07);
+}
+
+.box p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+/* ===== STATUS BADGE ===== */
+.status {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  width: max-content;
+}
+
+/* Completed */
+.status.green {
+  background: #ebf9f1; /* hijau pastel */
+  color: #2d7c4f;
+  border: 1px solid #d4f1df;
+}
+
+/* Processing */
+.status.orange {
+  background: #fff5e9; /* oranye pastel lembut */
+  color: #c78021;
+  border: 1px solid #ffe6c8;
+}
+
+/* Canceled */
+.status.red {
+  background: #fdecec; /* merah pastel */
+  color: #c75050;
+  border: 1px solid #f7c7c7;
+}
+
+/* ===== EMPTY ===== */
+.empty {
+  text-align: center;
+  font-size: 18px;
+  color: #8b8f99;
+  margin-top: 30px;
+}
+.btn-delete {
+  padding: 6px 12px;
+  border: none;
+  background: #ff3b30;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn-delete:hover {
+  background: #e02c23;
+}

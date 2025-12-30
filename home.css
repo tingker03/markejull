@@ -1,0 +1,202 @@
+   /* ========== RESET ========== */
+    *{
+      margin:0; padding:0;
+      box-sizing:border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body{
+      background:#f7f7f7;
+      color:#222;
+      overflow-x:hidden;
+    }
+
+    a{ text-decoration:none; }
+    img{ width:100%; display:block; }
+
+    /* ========== SLIDER HOME ========== */
+    .home{
+      position:relative;
+      width:100%;
+      height:90vh;
+      overflow:hidden;
+    }
+    .slider{
+      position:relative;
+      width:100%;
+      height:100%;
+    }
+    .slider_slider{
+      position:absolute;
+      width:100%;
+      height:100%;
+      opacity:0;
+      transition:0.7s ease-in-out;
+    }
+    .slider_slider.active{
+      opacity:1;
+    }
+    .slider_slider img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      filter:brightness(0.65);
+      transform:scale(1.05);
+    }
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.6));
+    }
+    .slide-detail{
+      position:absolute;
+      bottom:18%;
+      left:7%;
+      color:white;
+      max-width:450px;
+      animation:fadeUp 1s ease;
+    }
+    .slide-detail h1{
+      font-size:3rem;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+    .slide-detail p{
+      font-size:1.1rem;
+      margin-bottom:20px;
+      opacity:0.85;
+    }
+    .btn{
+      padding:12px 25px;
+      background:#ffd369;
+      color:#111;
+      border-radius:8px;
+      font-weight:600;
+      transition:0.2s;
+      display:inline-block;
+    }
+    .btn:hover{
+      background:#fff;
+      transform:translateY(-2px);
+    }
+
+    /* Arrows */
+    .left-arrow, .right-arrow{
+      position:absolute;
+      top:50%;
+      transform:translateY(-50%);
+      font-size:3rem;
+      color:white;
+      cursor:pointer;
+      z-index:10;
+      opacity:0.75;
+      transition:0.2s;
+    }
+    .left-arrow:hover, .right-arrow:hover{
+      opacity:1;
+    }
+    .left-arrow{ left:20px; }
+    .right-arrow{ right:20px; }
+
+    /* Animasi */
+    @keyframes fadeUp{
+      from{ opacity:0; transform:translateY(30px); }
+      to{ opacity:1; transform:translateY(0); }
+    }
+
+
+    /* ========== CATEGORY SECTION ========== */
+    .categories{
+      padding:70px 5%;
+    }
+    .category-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+      gap:25px;
+    }
+    .category-box{
+      background:rgba(255,255,255,0.8);
+      backdrop-filter:blur(10px);
+      padding:22px;
+      border-radius:18px;
+      box-shadow:0 4px 20px rgba(0,0,0,0.07);
+      text-align:center;
+      transition:0.3s ease;
+    }
+    .category-box:hover{
+      transform:translateY(-6px);
+      box-shadow:0 8px 25px rgba(0,0,0,0.12);
+    }
+    .category-box img{
+      width:140px;
+      margin:auto;
+      margin-bottom:15px;
+    }
+    .category-box h3{
+      font-size:1.3rem;
+      margin-bottom:8px;
+    }
+    .category-box p{
+      font-size:0.95rem;
+      opacity:0.75;
+      margin-bottom:12px;
+    }
+    .cat-btn{
+      font-size:1.4rem;
+      color:#222;
+      border:2px solid #222;
+      padding:7px 12px;
+      border-radius:50%;
+      display:inline-block;
+      transition:0.2s;
+    }
+    .cat-btn:hover{
+      background:#222;
+      color:white;
+    }
+
+
+    /* ========== PRODUCT SECTION ========== */
+    .products-section{
+      padding:50px 5% 90px;
+    }
+    .section-title{
+      text-align:center;
+      font-size:2.2rem;
+      margin-bottom:35px;
+    }
+    .box-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(230px, 1fr));
+      gap:22px;
+    }
+    .box{
+      background:white;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow:0 4px 20px rgba(0,0,0,0.07);
+      transition:0.25s;
+      padding-bottom:20px;
+    }
+    .box:hover{
+      transform:translateY(-5px);
+      box-shadow:0 8px 25px rgba(0,0,0,0.12);
+    }
+    .box img{
+      border-radius:16px 16px 0 0;
+      height:230px;
+      object-fit:cover;
+    }
+    .box .btn{
+      margin:20px auto 0;
+      text-align:center;
+      display:block;
+      width:130px;
+    }
+
+
+    /* ========== RESPONSIVE ========== */
+    @media(max-width:768px){
+      .slide-detail h1{ font-size:2.1rem; }
+      .slide-detail p{ font-size:1rem; }
+      .home{ height:70vh; }
+    }

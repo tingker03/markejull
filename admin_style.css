@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  --bg: #f4f4f6;
+  --card: #ffffff;
+  --primary: #343434;
+  --accent: #246bfd;
+  --soft: #e8e9ef;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  display: flex;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 240px;
+  background: #ffffff;
+  height: 100vh;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  position: fixed;
+}
+
+.sidebar .logo {
+  font-size: 22px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  margin-left: 260px;
+  padding: 30px;
+  width: calc(100% - 260px);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* ===== CARDS ===== */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 14px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+/* ===== FORM ===== */
+.product-form {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.product-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.product-form button {
+  padding: 12px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ===== TABLE ===== */
+.table-box {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  text-align: left;
+  padding: 12px;
+  background: var(--soft);
+}
+
+table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+.btn-update {
+  padding: 6px 12px;
+  border: none;
+  background: #ffb400;
+  color: #000;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn-update:hover {
+  background: #ffaa00;
+}
